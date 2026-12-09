@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Assiut City Booklet 2026/2027 · EPSF Assiut</title>
+<meta name="description" content="The local experience of Assiut, Upper Egypt, and the SEP hosting experience of EPSF Assiut.">
+<meta name="theme-color" content="#0a0c33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23e3a924'/%3E%3Cpath d='M20 22l22 12h16l22-12-6 34-24 26-24-26z' fill='%23141a6b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+<div id="loader" aria-hidden="true">
+  <svg class="wolf" viewBox="0 0 100 100"><circle cx="50" cy="50" r="47" fill="none" stroke="#e3a924" stroke-width="2"/><path d="M22 24l21 11h14l21-11-6 33-22 25-22-25z" fill="#e3a924"/><path d="M38 48l9 3m15-3l-9 3" stroke="#141a6b" stroke-width="3" stroke-linecap="round"/></svg>
+  <div class="ltxt">ASSIUT</div>
+  <div class="lbar"><i></i></div>
+</div>
+
+<div id="progress"><i></i></div>
+<div id="strip" aria-hidden="true"></div>
+
+<!-- moving background layers -->
+<div id="bg" aria-hidden="true">
+  <div class="bglayer l1"></div>
+  <div class="bglayer l2"></div>
+  <div class="bglayer l3"></div>
+  <canvas id="dust"></canvas>
+  <div class="vignette"></div>
+</div>
+<div id="glow" aria-hidden="true"></div>
+
+<header id="nav">
+  <a class="brand" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="47" fill="#e3a924"/><path d="M22 24l21 11h14l21-11-6 33-22 25-22-25z" fill="#141a6b"/></svg>
+    <span>Assiut <em>City Booklet</em></span>
+  </a>
+  <nav id="links">
+    <a href="#discover">Discover</a>
+    <a href="#live">Live</a>
+    <a href="#epsf">EPSF</a>
+    <a href="#sep">SEP</a>
+    <a href="#golden">Golden Egypt</a>
+  </nav>
+  <button id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+<aside id="dots" aria-label="Chapters"></aside>
+
+<main id="top">
+
+<!-- HERO -->
+<section id="hero">
+  <img class="anubis" id="anubis" src="img/anubis.png" alt="" draggable="false">
+  <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+  <div class="hero-in">
+    <div class="tag"><span>ASSIUT CITY BOOKLET</span><span>UPPER EGYPT</span></div>
+    <h1 id="h1"><span>A</span><span>S</span><span>S</span><span>I</span><span>U</span><span>T</span></h1>
+    <p class="sub">The local experience <i>◆</i> Modern explorer</p>
+    <p class="edition">2026 / 2027 &nbsp;·&nbsp; EPSF Assiut</p>
+    <a href="#welcome" class="cue" aria-label="Scroll"><span>Scroll to begin</span><i></i></a>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section id="welcome" class="sec">
+  <div class="vtitle" data-speed="-0.06">WELCOME</div>
+  <div class="wrap two">
+    <figure class="frame reveal" data-tilt><img data-speed="0.05" loading="lazy" src="img/i-004-001.jpg" alt="Assiut and the Nile at sunset"></figure>
+    <div class="copy">
+      <p class="eyebrow reveal">Chapter 01 · Welcome to Assiut</p>
+      <h2 class="reveal">A city waiting<br>to be <em>discovered</em></h2>
+      <p class="reveal">Welcome to Assiut, a city where history meets everyday life and traditions blend with modern energy.</p>
+      <p class="reveal">Located in the heart of Upper Egypt, Assiut offers a unique experience shaped by its rich heritage, the Nile River, warm hospitality, and vibrant local culture.</p>
+      <p class="reveal">From exploring historic streets and traditional markets to enjoying coffee by the Nile, every corner has a story worth discovering.</p>
+      <blockquote class="reveal">Assiut is not just a destination to visit, it is a place to experience. Come as a visitor, leave with memories.</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stat reveal"><b data-count="1957">0</b><span>Assiut University, the first university in Upper Egypt</span></div>
+    <div class="stat reveal"><b data-count="1982">0</b><span>EPSF launched in Egypt</span></div>
+    <div class="stat reveal"><b data-count="8">0</b><span>Summer hosting seasons</span></div>
+    <div class="stat reveal"><b data-count="16">0</b><span>Incoming SEPers hosted</span></div>
+    <div class="stat reveal"><b data-count="20">0</b><span>Things on the Assiut bucket list</span></div>
+  </div>
+</section>
+
+<!-- PART ONE divider -->
+<section id="discover" class="part">
+  <div class="part-in">
+    <span class="pn reveal">PART ONE</span>
+    <h2 class="reveal">DISCOVER<br>ASSIUT</h2>
+    <div class="orn reveal"></div>
+  </div>
+</section>
+
+<!-- KNOW -->
+<section id="know" class="sec">
+  <div class="vtitle" data-speed="-0.06">GETTING TO KNOW ASSIUT</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 02 · Getting to know Assiut</p>
+    <h2 class="reveal">The heart of <em>Upper Egypt</em></h2>
+    <div class="two top">
+      <div class="copy">
+        <p class="reveal">Assiut is one of the most important cities in Upper Egypt and the capital of Assiut Governorate.</p>
+        <p class="reveal">Located along the western bank of the Nile, it serves as a major center for education, trade, agriculture, and culture.</p>
+        <p class="reveal">The city connects different communities across Upper Egypt and combines the charm of traditional Egyptian life with the development of a modern urban center.</p>
+      </div>
+      <ul class="facts">
+        <li class="reveal"><i>01</i><div><small>Location</small>Upper Egypt, Egypt</div></li>
+        <li class="reveal"><i>02</i><div><small>River</small>The Nile</div></li>
+        <li class="reveal"><i>03</i><div><small>Governorate capital</small>Assiut City</div></li>
+        <li class="reveal"><i>04</i><div><small>Known for</small>History, education, traditional crafts, and commerce</div></li>
+        <li class="reveal"><i>05</i><div><small>Local identity</small>Upper Egyptian heritage and hospitality</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section id="history" class="sec hist">
+  <div class="vtitle" data-speed="-0.06">HISTORY</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 03 · A journey through history</p>
+    <h2 class="reveal">Centuries of <em>stories</em></h2>
+    <div class="two top">
+      <div class="copy">
+        <p class="reveal">Assiut has a long history that reflects the different civilizations that shaped Egypt. The region has witnessed ancient Egyptian, Greek, Roman, Coptic, and Islamic influences, each contributing to its cultural and historical identity.</p>
+        <p class="reveal">Its surrounding archaeological sites reveal the importance of the region throughout ancient Egyptian history, while its monasteries and historic mosques reflect its religious heritage.</p>
+        <p class="reveal">Today, these different historical layers remain part of the city&rsquo;s character.</p>
+        <blockquote class="reveal">Exploring Assiut is an opportunity to discover the stories of a region that has been an important part of Egyptian history for centuries.</blockquote>
+      </div>
+      <div class="timeline" id="timeline">
+        <div class="tl-line"><i></i></div>
+        <div class="tl-item"><b>Ancient Egyptian</b><span>Rock-cut tombs and burial sites across the region.</span></div>
+        <div class="tl-item"><b>Greek</b><span>One of the layers that shaped Egypt&rsquo;s cultural identity.</span></div>
+        <div class="tl-item"><b>Roman</b><span>Another layer in the region&rsquo;s long story.</span></div>
+        <div class="tl-item"><b>Coptic</b><span>Monasteries tied to the Holy Family&rsquo;s journey through Egypt.</span></div>
+        <div class="tl-item"><b>Islamic</b><span>Historic mosques that reflect the city&rsquo;s religious heritage.</span></div>
+      </div>
+    </div>
+  </div>
+  <figure class="wide reveal"><img data-speed="0.08" loading="lazy" src="img/i-006-005.jpg" alt="Ancient Egyptian relief"></figure>
+</section>
+
+<!-- LANDMARKS -->
+<section id="landmarks" class="sec">
+  <div class="vtitle" data-speed="-0.06">LANDMARKS</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 04 · Assiut through its landmarks</p>
+    <h2 class="reveal">Where history <em>comes to life</em></h2>
+    <div class="explorer reveal">
+      <div class="ex-tabs" id="lmTabs" role="tablist"></div>
+      <div class="ex-view">
+        <div class="ex-img" id="lmImg"></div>
+        <div class="ex-txt"><span id="lmNum">01</span><h3 id="lmTitle"></h3><p id="lmText"></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STREETS -->
+<section id="streets" class="sec">
+  <div class="vtitle" data-speed="-0.06">STREETS</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 05 · The stories behind the streets</p>
+    <h2 class="reveal">More than just <em>streets</em></h2>
+    <p class="lead reveal">Some of Assiut&rsquo;s most interesting stories can be found in its streets and traditional commercial areas. The city center is filled with old buildings, small shops, traditional markets, and familiar meeting points that reflect the everyday rhythm of local life.</p>
+    <div class="cards3">
+      <article class="card reveal" data-tilt><i>01</i><h3>El-Gomhoreya Street</h3><p>One of the city&rsquo;s major commercial streets, connecting important shopping areas and everyday services.</p></article>
+      <article class="card reveal" data-tilt><i>02</i><h3>Yousry Ragheb Street</h3><p>A lively urban area known for its shops and commercial activity.</p></article>
+      <article class="card reveal" data-tilt><i>03</i><h3>Mahmoud Rashwan Street</h3><p>An important street surrounded by commercial and service areas, caf&eacute;s, and local businesses.</p></article>
+    </div>
+    <p class="lead reveal">Walking through these streets offers visitors a chance to discover the city beyond its famous landmarks.</p>
+  </div>
+</section>
+
+<!-- NILE -->
+<section id="nile" class="nile">
+  <div class="nile-bg" data-speed="0.15" style="background-image:url(img/i-004-001.jpg)"></div>
+  <div class="nile-shade"></div>
+  <svg class="waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path class="w1" d="M0 100 Q 180 40 360 100 T 720 100 T 1080 100 T 1440 100 V200 H0Z"/><path class="w2" d="M0 120 Q 180 70 360 120 T 720 120 T 1080 120 T 1440 120 V200 H0Z"/></svg>
+  <div class="wrap nile-in">
+    <p class="eyebrow reveal">Chapter 06 · The Nile side of Assiut</p>
+    <h2 class="reveal">Life along <em>the river</em></h2>
+    <p class="lead reveal">The Nile is an essential part of Assiut&rsquo;s identity. For generations, it has influenced the development of the city, supported agriculture, and shaped the lifestyle of nearby communities. Today, the Nile Corniche is one of the city&rsquo;s most popular places to relax and enjoy the outdoors.</p>
+    <div class="nile-grid">
+      <article class="glass reveal"><i>01</i><h3>Assiut Nile Corniche</h3><p>A popular riverside destination for walking, meeting friends, and enjoying the views.</p></article>
+      <article class="glass reveal"><i>02</i><h3>South Hub</h3><p>A modern riverside social destination offering food and casual dining experiences with views of the Nile.</p></article>
+      <article class="glass reveal"><i>03</i><h3>Assiut Barrage</h3><p>A historic engineering structure built in the early twentieth century to regulate the flow of water into the Ibrahimiyya Canal.</p></article>
+    </div>
+    <div class="dm reveal"><h4>Don&rsquo;t miss</h4><ul><li>Enjoying an evening walk along the Corniche</li><li>Watching the sunset over the Nile</li><li>Discovering the riverside atmosphere</li><li>Taking memorable photographs of the river</li></ul></div>
+    <div class="strip3 reveal">
+      <img loading="lazy" data-zoom src="img/i-010-014.jpg" alt="Assiut Barrage">
+      <img loading="lazy" data-zoom src="img/i-011-016.jpg" alt="South Hub at night">
+      <img loading="lazy" data-zoom src="img/i-011-018.jpg" alt="South Hub dining">
+    </div>
+  </div>
+</section>
+
+<!-- BEYOND -->
+<section id="beyond" class="sec">
+  <div class="vtitle" data-speed="-0.06">BEYOND THE CITY</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 07 · Beyond the city</p>
+    <h2 class="reveal">Discover the wider <em>Assiut region</em></h2>
+    <p class="lead reveal">The beauty of Assiut extends beyond the city itself, with several important historical and religious destinations across the governorate. Drag, swipe or tap a destination to see its photo gallery.</p>
+  </div>
+  <div class="hscroll reveal" id="beyondRail"></div>
+  <div class="wrap"><p class="lead reveal">These destinations offer a deeper understanding of the historical and cultural importance of the Assiut region.</p></div>
+</section>
+
+<!-- CULTURE -->
+<section id="culture" class="sec">
+  <div class="vtitle" data-speed="-0.06">CULTURE &amp; ART</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapters 08 &amp; 16 · Culture, art and local heritage</p>
+    <h2 class="reveal">The creative side <em>of Assiut</em></h2>
+    <div class="two top">
+      <div class="copy">
+        <p class="reveal">Assiut&rsquo;s cultural identity is reflected in its traditional crafts, artistic expressions, and community heritage.</p>
+        <div class="item reveal"><i>01</i><div><h3>Assiut Tally</h3><p>One of the region&rsquo;s most distinctive traditional crafts. Assiut Tally is a form of hand embroidery traditionally created on lightweight cotton or linen fabric using metallic threads. Its geometric patterns and delicate details have made it a recognizable part of Upper Egyptian cultural heritage.</p></div></div>
+        <div class="item reveal"><i>02</i><div><h3>Traditional carpet weaving</h3><p>Handmade carpets and kilim weaving are also part of the traditional crafts found across the region.</p></div></div>
+        <div class="item reveal"><i>03</i><div><h3>Assiut Culture Palace</h3><p>A cultural center that hosts artistic performances, theatrical activities, exhibitions, workshops, and literary events. It provides opportunities to discover local creativity and participate in cultural activities.</p></div></div>
+      </div>
+      <div class="tally reveal" id="tally"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><span>Hover, move, explore</span></div>
+    </div>
+    <blockquote class="reveal">Preserving local heritage: traditional crafts are more than handmade products. They are a connection to the history, identity, and stories of local communities.</blockquote>
+    <div class="mosaic" id="craftGal"></div>
+    <h3 class="sub-h reveal">Museums</h3>
+    <div class="mosaic" id="museumGal"></div>
+  </div>
+</section>
+
+<!-- STUDENT + UNI -->
+<section id="uni" class="sec">
+  <div class="vtitle" data-speed="-0.06">STUDENT LIFE</div>
+  <div class="wrap two">
+    <div class="copy">
+      <p class="eyebrow reveal">Chapters 09 &amp; 10 · Student life · Assiut University</p>
+      <h2 class="reveal">A city full of <em>young energy</em></h2>
+      <p class="reveal">Assiut has a lively student community that contributes significantly to the city&rsquo;s social and cultural atmosphere. Students from different parts of Egypt come together to study, build friendships, participate in activities, and explore new opportunities.</p>
+      <p class="reveal">The city&rsquo;s caf&eacute;s, restaurants, university surroundings, and student organizations create an active environment for young people.</p>
+      <blockquote class="reveal">Student life here is about more than lectures and exams. It is about friendships, shared experiences, and personal growth.</blockquote>
+    </div>
+    <figure class="frame reveal" data-tilt><img data-speed="0.05" loading="lazy" src="img/i-021-061.jpg" alt="Students in Assiut"></figure>
+  </div>
+  <div class="wrap two rev">
+    <figure class="frame reveal" data-tilt><img data-speed="0.05" loading="lazy" src="img/i-022-063.jpg" alt="Assiut University"></figure>
+    <div class="copy">
+      <h3 class="big reveal">Assiut University</h3>
+      <p class="eyebrow reveal">A landmark of education in Upper Egypt</p>
+      <div class="since reveal"><small>Established</small><b data-count="1957">0</b></div>
+      <p class="reveal">Established in 1957, Assiut University was the first university in Upper Egypt. It began with the Faculties of Science and Engineering before expanding to include a wide range of academic disciplines.</p>
+      <p class="reveal">Today, it is an important educational and research center that attracts students and academics from different parts of Egypt. The university also plays an important role in student activities, cultural events, scientific initiatives, and community engagement. Its campus is an essential part of the city&rsquo;s identity and youthful atmosphere.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PART TWO -->
+<section id="live" class="part">
+  <div class="part-in">
+    <span class="pn reveal">PART TWO</span>
+    <h2 class="reveal">LIVE<br>ASSIUT</h2>
+    <div class="orn reveal"></div>
+  </div>
+</section>
+
+<!-- TASTE -->
+<section id="taste" class="sec">
+  <div class="vtitle" data-speed="-0.06">A TASTE OF ASSIUT</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 11 · A taste of Assiut</p>
+    <h2 class="reveal">Discover the flavors <em>of Upper Egypt</em></h2>
+    <p class="lead reveal">Food is one of the best ways to experience a new culture, and Assiut offers a variety of traditional Egyptian flavors and local favorites.</p>
+    <div class="dishes">
+      <article class="dish reveal"><i>01</i><h3>Eish Shamsi</h3><p>A traditional Upper Egyptian bread known for its round shape and distinctive preparation.</p></article>
+      <article class="dish reveal"><i>02</i><h3>Feteer Meshaltet</h3><p>A traditional Egyptian layered pastry that can be enjoyed with sweet or savory fillings.</p></article>
+      <article class="dish reveal"><i>03</i><h3>Egyptian breakfast</h3><p>A classic combination of ful medames, taameya, fresh bread, cheese, and local vegetables.</p></article>
+      <article class="dish reveal"><i>04</i><h3>Traditional grills</h3><p>Kofta, kebab, grilled chicken, and other popular Egyptian dishes.</p></article>
+      <article class="dish reveal"><i>05</i><h3>Egyptian desserts</h3><p>Traditional sweets such as basbousa, konafa, and Om Ali.</p></article>
+    </div>
+    <div class="foodphotos" id="foodGal"></div>
+  </div>
+</section>
+
+<!-- WHERE TO EAT -->
+<section id="eat" class="sec">
+  <div class="vtitle" data-speed="-0.06">WHERE TO EAT</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapters 12 &amp; 13 · Caf&eacute;s, sweet stops &amp; where to eat</p>
+    <h2 class="reveal">A food guide <em>for every taste</em></h2>
+    <p class="lead reveal">Whether you are looking for traditional Egyptian food or a quick meal with friends, Assiut has several dining options. Caf&eacute;s are an important part of social life: popular meeting places for friends, students, and families.</p>
+    <div class="chips reveal" id="eatChips"></div>
+    <div class="venues" id="venues"></div>
+    <p class="note reveal">Local menus, opening hours, and availability may change, so check the latest information before visiting.</p>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop" class="sec">
+  <div class="vtitle" data-speed="-0.06">SHOPPING</div>
+  <div class="wrap two">
+    <div class="copy">
+      <p class="eyebrow reveal">Chapter 14 · Shopping like a local</p>
+      <h2 class="reveal">From traditional markets <em>to modern shops</em></h2>
+      <p class="reveal">Shopping in Assiut is an experience that reflects the city&rsquo;s everyday rhythm. The city&rsquo;s commercial streets offer a lively atmosphere filled with clothing shops, accessories, textiles, spices, and local products.</p>
+      <div class="item reveal"><i>01</i><div><h3>El-Gomhoreya Street</h3><p>A major shopping destination with a variety of clothing, accessories, and everyday stores.</p></div></div>
+      <div class="item reveal"><i>02</i><div><h3>Yousry Ragheb Street</h3><p>A lively commercial area offering different shopping options.</p></div></div>
+      <div class="item reveal"><i>03</i><div><h3>Al-Mamsha El-Togary</h3><p>A central commercial area where visitors can explore different shops and local businesses.</p></div></div>
+    </div>
+    <div class="buy reveal"><h4>What to buy</h4><ul><li>Traditional handmade products</li><li>Assiut Tally-inspired souvenirs</li><li>Clothing and accessories</li><li>Local sweets and packaged food products</li></ul></div>
+  </div>
+</section>
+
+<!-- PEOPLE -->
+<section id="people" class="quote-sec">
+  <div class="qimg" data-speed="0.12" style="background-image:url(img/i-031-086.jpg)"></div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 15 · People and traditions</p>
+    <h2 class="reveal">The spirit of Upper Egyptian <em>hospitality</em></h2>
+    <p class="lead reveal">One of the most memorable things about Assiut is its people. Hospitality, generosity, and strong community connections are important parts of everyday life in Upper Egypt. Family gatherings, welcoming guests, and sharing food are traditions that reflect the warmth of the local community. Visitors may notice that simple conversations and friendly interactions can quickly turn into meaningful connections.</p>
+    <blockquote class="reveal big">In Assiut, hospitality is not just a tradition. It is a way of life.</blockquote>
+  </div>
+</section>
+
+<!-- FUN -->
+<section id="fun" class="sec">
+  <div class="wrap">
+    <p class="eyebrow reveal">Photo gallery · Fun &amp; moments</p>
+    <h2 class="reveal">Fun <em>&amp; moments</em></h2>
+    <div class="polas" id="funGal"></div>
+  </div>
+</section>
+
+<!-- BUCKET -->
+<section id="bucket" class="sec">
+  <div class="vtitle" data-speed="-0.06">BUCKET LIST</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 17 · Your Assiut bucket list</p>
+    <h2 class="reveal">20 things to experience <em>before you leave</em></h2>
+    <p class="lead reveal">Make the most of your visit and discover the city through its landmarks, food, and local experiences. Tap an item to tick it off.</p>
+    <div class="bucket-head reveal">
+      <svg viewBox="0 0 120 120" class="pring"><circle cx="60" cy="60" r="52" class="bg"/><circle cx="60" cy="60" r="52" class="fg" id="pfg"/></svg>
+      <div class="pnum"><b id="pcount">0</b><span>of 20</span></div>
+      <button id="preset" type="button">Reset</button>
+    </div>
+    <ol class="bucket" id="bucketList"></ol>
+  </div>
+</section>
+
+<!-- PART THREE -->
+<section id="epsf" class="part">
+  <div class="part-in">
+    <span class="pn reveal">PART THREE</span>
+    <h2 class="reveal">EPSF<br>ASSIUT</h2>
+    <div class="orn reveal"></div>
+  </div>
+</section>
+
+<section id="epsf-body" class="sec">
+  <div class="vtitle" data-speed="-0.06">EPSF ASSIUT</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 18 · EPSF Assiut</p>
+    <h2 class="reveal">One of the founders of <em>EPSF in Egypt</em></h2>
+    <div class="steps">
+      <div class="step reveal"><b>1982</b><span>EPSF launched in Egypt</span></div>
+      <div class="step reveal"><b>2010 <em>→ now</em></b><span>Three scientific conferences hosted for pharmacy students in all governorates</span></div>
+      <div class="step reveal"><b>SOTW</b><span>Scientific conferences for pharmacy students in Upper Egypt</span></div>
+    </div>
+    <p class="lead reveal">EPSF-Assiut is one of the founders of EPSF in Egypt, which was launched in 1982. From 2010 to the present day, we hosted three scientific conferences for pharmacy students in all governorates of Egypt. We also hosted many SOTW conferences, which are scientific conferences for pharmacy students in Upper Egypt governorates, and we are continuing to give to this day.</p>
+    <div class="links reveal">
+      <a class="btn" href="https://www.facebook.com/share/1KqsvV1Ne4/" target="_blank" rel="noopener">Facebook · EPSF Assiut</a>
+      <a class="btn" href="https://www.instagram.com/epsf_assiut?lqvp=bmpmcTdzanZlZ2oz" target="_blank" rel="noopener">Instagram · @epsf_assiut</a>
+    </div>
+    <h3 class="sub-h reveal">Conferences &amp; gatherings</h3>
+    <div class="mosaic" id="epsfGal"></div>
+  </div>
+</section>
+
+<!-- PART FOUR -->
+<section id="sep" class="part">
+  <div class="part-in">
+    <span class="pn reveal">PART FOUR</span>
+    <h2 class="reveal">SEP<br>EXPERIENCE</h2>
+    <p class="reveal pdesc">Discover the people, friendships, activities, and unforgettable memories that make SEP special.</p>
+    <div class="orn reveal"></div>
+  </div>
+</section>
+
+<section id="hosting" class="sec">
+  <div class="vtitle" data-speed="-0.06">HOSTING</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Our summer hosting · last 8 seasons</p>
+    <h2 class="reveal">The <em>LEOs</em> behind the hosting</h2>
+    <div class="hostnums reveal"><div><b data-count="16">0</b><span>Incoming SEPers hosted</span></div><div><b data-count="8">0</b><span>Summer seasons</span></div></div>
+    <p class="lead reveal">Incoming SEPers per season, with the LEO who led the hosting. Pick a season.</p>
+    <div class="chips reveal" id="seasonChips"></div>
+    <div class="season" id="seasonView"></div>
+  </div>
+</section>
+
+<!-- NATASHA -->
+<section id="natasha" class="sec">
+  <div class="vtitle" data-speed="-0.06">HER JOURNEY</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Season 2025/26 · Natasha Novak</p>
+    <div class="two">
+      <div class="copy">
+        <h2 class="reveal">Natasha Novak<br><em>her journey</em></h2>
+        <dl class="dl reveal">
+          <div><dt>Nationality</dt><dd>Serbian</dd></div>
+          <div><dt>Duration</dt><dd>12 Aug &ndash; 28 Aug</dd></div>
+          <div><dt>Hosted by</dt><dd>LEO Basmala Khaled</dd></div>
+          <div><dt>Incoming SEPers</dt><dd>1</dd></div>
+          <div><dt>Training</dt><dd>Industrial Training and Scientific Research</dd></div>
+          <div><dt>Accommodation</dt><dd>Assiut University Hosting House</dd></div>
+        </dl>
+      </div>
+      <figure class="frame reveal" data-tilt><img id="portrait" data-speed="0.05" loading="lazy" alt="Natasha Novak"></figure>
+    </div>
+    <div class="chips reveal" id="chapChips"></div>
+    <div class="chapter" id="chapView"></div>
+    <div class="fb reveal">
+      <span class="qm">&ldquo;</span>
+      <div><small>Natasha Novak &middot; Serbia &middot; 2025/26</small><h3>In her own words</h3><p>Hosted by LEO Basmala Khaled &middot; Assiut, Egypt</p>
+      <a class="btn" href="https://drive.google.com/file/d/1f1B7fEousMXbGB8PC6hpk3PX-3IFal0O/view?usp=drivesdk" target="_blank" rel="noopener">&#9654; Watch Natasha&rsquo;s feedback</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- GOLDEN EGYPT -->
+<section id="golden" class="sec">
+  <div class="vtitle" data-speed="-0.06">GOLDEN EGYPT</div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Chapter 22 · Golden Egypt videos</p>
+    <h2 class="reveal">Our lovely <em>Golden Egypt</em> videos</h2>
+    <p class="lead reveal">With that brief intro about our city, we leave you with our lovely Golden Egypt videos. You can find these videos and more about our association on our Facebook page &ldquo;EPSF- Assiut&rdquo;.</p>
+    <div class="eps" id="eps"></div>
+  </div>
+</section>
+
+<!-- FINALE -->
+<section id="thanks" class="finale">
+  <img class="anubis f" src="img/anubis.png" alt="" data-speed="-0.1">
+  <div class="fin-in">
+    <p class="eyebrow">Thank you</p>
+    <h2 class="ar" lang="ar" dir="rtl">شكرًا</h2>
+    <p class="fq">Assiut, where the wolf watches over the Nile</p>
+    <div class="fl">EPSF &nbsp;&middot;&nbsp; ASSIUT</div>
+    <button class="btn" id="totop" type="button">Back to the beginning</button>
+  </div>
+</section>
+
+</main>
+
+<div id="lb" hidden>
+  <button class="x" aria-label="Close">&times;</button>
+  <button class="p" aria-label="Previous">&lsaquo;</button>
+  <button class="n" aria-label="Next">&rsaquo;</button>
+  <img alt="">
+  <div class="cap"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
